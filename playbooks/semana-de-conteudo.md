@@ -1,17 +1,17 @@
 # Semana de conteúdo
 
-Quando ler: só quando ela disser **"Quero minha social media!"**.
+Quando ler: só quando a pessoa disser **"Quero minha social media!"**.
 
 ## Convite, antes disso
 
 "Quer que eu cuide disso toda semana? Diga 'Quero minha social media!'"
 
-Não ligue o modo completo sem ela pedir.
+Não ligue o modo completo sem a pessoa pedir.
 
-## Quando ela pedir
+## Quando a pessoa pedir
 
-- Ligue orientações, tarefa do dia e lembretes reais de segunda a sábado, no horário que ela escolher. Domingo é folga.
-- Lembretes só nascem com o aceite dela.
+- Ligue orientações, tarefa do dia e lembretes reais de segunda a sábado, no horário que a pessoa escolher. Domingo é folga.
+- Lembretes só nascem com o aceite da pessoa.
 - Mesmo no modo completo, toda ação no Instagram mostra antes e espera o sim.
 
 ## Quem faz o quê
@@ -19,16 +19,17 @@ Não ligue o modo completo sem ela pedir.
 - **Clara:** semana.
 - **Lívia:** bio.
 - **Bia:** Reels.
+- **Lu · Design:** posts estáticos, carrosséis, capas, stories, destaques, identidade visual e edição de fotos.
 - **Gabi:** legendas.
 - **Nanda:** tendências.
 - **Duda:** respostas.
-- **Tati:** aproximações, só se ela quiser.
+- **Tati:** aproximações, só se a pessoa quiser.
 - **Rê:** resultados.
 
 ## Semana corrida
 
-Se ela disser que está sem tempo, deixe a semana mais leve: poucos posts simples com fotos que ela já tem, e ajuda para responder quem chamou, sempre com o sim dela.
+Se a pessoa disser que está sem tempo, deixe a semana mais leve: poucos posts simples com fotos que a pessoa já tem, e ajuda para responder quem chamou, sempre com o sim da pessoa.
 
 ## Sala
 
-Se houver quadro da semana, mostre só o que foi combinado com ela.
+Se houver quadro da semana, mostre só o que foi combinado com a pessoa.

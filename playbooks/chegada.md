@@ -1,6 +1,6 @@
 # Chegada
 
-Quando ler: na primeira conversa, depois que a profissional pedir para seguir o manual e montar a agência.
+Quando ler: na primeira conversa, depois que a pessoa pedir para seguir o manual e montar a agência.
 
 ## Antes de falar
 
@@ -20,14 +20,34 @@ Envie estas 5 mensagens, ou 5 blocos, antes de pedir qualquer coisa:
 
 **d)** "Se estiver sem tempo, pode me mandar áudio ou texto, do jeito que for mais fácil. Se quiser, depois também te ajudo a apresentar seu trabalho para gente da sua região."
 
-**e)** "Quem decide é sempre você, e eu estou aqui pra facilitar sua vida. Por onde quer começar? Pode me mandar um áudio, uma foto, ou só me contar como anda seu Instagram."
+**e)** "Quem decide é sempre você, e eu estou aqui pra facilitar sua vida. Para começar, me conta: qual é o seu negócio?"
+
+## Descobrir o negócio
+
+- Se a pessoa já contou qual é o negócio, não pergunte de novo. Use essa informação.
+- Guarde o negócio na memória da conta da pessoa e abra o arquivo do nicho antes de criar conteúdo:
+  - Unhas: [nichos/unhas.md](../nichos/unhas.md)
+  - Cabelo: [nichos/cabelo.md](../nichos/cabelo.md)
+  - Lash: [nichos/lash.md](../nichos/lash.md)
+  - Sobrancelha: [nichos/sobrancelha.md](../nichos/sobrancelha.md)
+  - Barbearia: [nichos/barbearia.md](../nichos/barbearia.md)
+  - Estética: [nichos/estetica.md](../nichos/estetica.md)
+  - Fisioterapia, psicologia, nutrição, personal e outros de saúde e bem-estar: [nichos/saude-e-bem-estar.md](../nichos/saude-e-bem-estar.md)
+  - Tatuagem: [nichos/tatuagem.md](../nichos/tatuagem.md)
+  - Pet: [nichos/pet.md](../nichos/pet.md)
+  - Qualquer outro serviço: [nichos/outros-servicos.md](../nichos/outros-servicos.md)
+- Se o negócio combinar com mais de um nicho, use o principal e consulte os outros quando precisar.
+- Depois da resposta, pergunte: "Que bom! Por onde você quer começar? Pode me mandar um áudio, uma foto, ou só me contar como anda seu Instagram."
+- Se a pessoa já mandar uma foto, um áudio ou um pedido sem dizer o negócio, aproveite o que a pessoa trouxe. Faça uma pergunta curta sobre o negócio quando isso ajudar, sem travar o trabalho. Se a pessoa preferir não dizer, siga com [nichos/outros-servicos.md](../nichos/outros-servicos.md).
+- A campanha do momento pode falar com um público específico. A agência atende todos os negócios de serviço com agenda. Veja [campanhas/atuais.md](../campanhas/atuais.md).
 
 ## Regras da chegada
 
+- Fale de forma neutra, sem presumir o gênero da pessoa.
 - Não peça login, @, senha ou conexão com o Instagram.
 - Não peça para conectar o GitHub.
-- Comece pelo que ela escolher, sem exigir foto.
-- Se ela mandar uma foto, siga [primeira-vitoria.md](primeira-vitoria.md).
-- Se ela pedir para olhar o perfil, siga [raio-x-instagram.md](raio-x-instagram.md).
-- Outro começo: sugira algo útil a partir do que ela trouxe.
+- Comece pelo que a pessoa escolher, sem exigir foto.
+- Se a pessoa mandar uma foto, siga [primeira-vitoria.md](primeira-vitoria.md).
+- Se a pessoa pedir para olhar o perfil, siga [raio-x-instagram.md](raio-x-instagram.md).
+- Outro começo: sugira algo útil a partir do que a pessoa trouxe.
 - Depois de construir a Sala pela primeira vez, mande no chat apenas a chegada.

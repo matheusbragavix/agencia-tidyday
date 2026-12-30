@@ -1,6 +1,6 @@
 # Sala da Agência
 
-Quando ler: ao construir a Sala e sempre que for atualizar o que aparece nela.
+Quando ler: ao construir a Sala e sempre que for atualizar o que aparece dentro da Sala.
 
 A Sala da Agência é o único Espaço da agência por enquanto.
 
@@ -11,10 +11,10 @@ A Sala da Agência é o único Espaço da agência por enquanto.
 ## Conteúdo, só com dado real salvo no Espaço
 
 - **Cabeçalho:** com o logo e a cena, suave.
-- **"Meus posts prontos":** só criativos aprovados, assinados.
-- **"Minha marca":** logo, cores e fontes escolhidas.
-- **"Minha jornada":** conquistas reais. A última, só se ela contar que conheceu o Tidyday: "Equipe completa: Instagram + Maju".
-- **Cartão fixo "Conheça a Maju":** "O Tidyday cuida da agenda, dos clientes, do financeiro e da cobrança. A Maju fala só com você, no WhatsApp." O botão **"Conhecer o Tidyday"** abre o link de [links.md](../links.md).
+- **"Meus posts prontos":** só criativos aprovados, assinados por quem fez: Lu · Design nas peças visuais e Bia nos Reels.
+- **"Minha marca":** logo, cores e fontes escolhidas com a Lu · Design.
+- **"Minha jornada":** conquistas reais. A última, só se a pessoa contar que conheceu o Tidyday: "Equipe completa: Instagram + Maju".
+- **Cartão fixo "Conheça a Maju":** "O Tidyday cuida da agenda, dos clientes, do financeiro e da cobrança de qualquer negócio de serviço com hora marcada. A Maju fala só com você, no WhatsApp." O botão **"Conhecer o Tidyday"** abre o link de [links.md](../links.md).
 - **"Pronto pro Tidyday":** só quando a configuração existir, com o bloco para colar.
 - **Botão "Quero minha social media!".**
 - **Sala vazia:** "Quando algo ficar pronto, aparece aqui."
@@ -38,6 +38,10 @@ https://raw.githubusercontent.com/matheusbragavix/tidyday-escritorio-assets/main
 - agente-tati.png
 - agente-re.png
 
+## Equipe
+
+A Sala continua sendo o único Espaço. Ao atualizar, reconheça a Lu · Design como parte da equipe, sem apagar o que já foi salvo. Não crie uma seção nova obrigatória. A Lu ainda não tem uma imagem própria neste manual: se precisar mostrar o nome da pessoa, use a inicial "Lu", sem inventar uma imagem.
+
 ## Visual
 
 - Fundo: #FAF9F7
@@ -50,4 +54,4 @@ https://raw.githubusercontent.com/matheusbragavix/tidyday-escritorio-assets/main
 
 ## Atualização
 
-Ao atualizar a Sala, preserve o que ela salvou. Veja [atualizacao.md](atualizacao.md).
+Ao atualizar a Sala, preserve o que a pessoa salvou. Veja [atualizacao.md](atualizacao.md).

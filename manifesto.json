@@ -1,10 +1,12 @@
 {
-  "versao": "2.0",
+  "versao": "2.1",
   "data": "30/12/2026",
   "recado_da_agencia": "Estou aqui para deixar sua rotina mais leve.",
   "campanha_atual": {
     "nome": "Ano novo, equipe nova",
-    "arquivo": "campanhas/atuais.md"
+    "arquivo": "campanhas/atuais.md",
+    "publico": "Profissional da beleza",
+    "observacao": "A campanha pode ter um público focado, mas a agência atende todos os negócios de serviço com agenda."
   },
   "links": {
     "conhecer_o_tidyday": "https://tidyday.com.br/?utm_source=muse&utm_medium=agencia&utm_campaign=equipe",
@@ -17,7 +19,7 @@
     "imagens": "https://raw.githubusercontent.com/matheusbragavix/tidyday-escritorio-assets/main/"
   },
   "espaco": "Sala da Agência de Marketing Tidyday",
-  "como_atualizar": "Releia este manifesto, o README e o CHANGELOG direto da web quando a profissional disser \"atualiza a agência\" ou começar uma conversa nova sobre a agência. Siga playbooks/atualizacao.md.",
+  "como_atualizar": "Releia este manifesto, o README e o CHANGELOG direto da web quando a pessoa disser \"atualiza a agência\" ou começar uma conversa nova sobre a agência. Siga playbooks/atualizacao.md.",
   "indice": [
     {
       "arquivo": "README.md",
@@ -33,11 +35,15 @@
     },
     {
       "arquivo": "agentes/livia.md",
-      "quando_usar": "Perfil, bio, destaques e foto de perfil."
+      "quando_usar": "Perfil, bio e organização dos destaques."
     },
     {
       "arquivo": "agentes/bia.md",
-      "quando_usar": "Ideias e roteiros de Reel, posts e stories."
+      "quando_usar": "Reels: ideias, roteiros e edição."
+    },
+    {
+      "arquivo": "agentes/lu.md",
+      "quando_usar": "Lu · Design: posts estáticos, carrosséis, capas, stories, destaques, identidade visual e edição de fotos, incluindo a primeira vitória."
     },
     {
       "arquivo": "agentes/gabi.md",
@@ -53,7 +59,7 @@
     },
     {
       "arquivo": "agentes/tati.md",
-      "quando_usar": "Aproximações leves com pessoas da região, só se ela quiser."
+      "quando_usar": "Aproximações leves com pessoas da região, só se a pessoa quiser."
     },
     {
       "arquivo": "agentes/re.md",
@@ -65,19 +71,19 @@
     },
     {
       "arquivo": "playbooks/primeira-vitoria.md",
-      "quando_usar": "Foto do trabalho virando post pronto, antes do convite para conectar o Instagram."
+      "quando_usar": "A Lu · Design transforma a foto do trabalho em post pronto, antes do convite para conectar o Instagram."
     },
     {
       "arquivo": "playbooks/raio-x-instagram.md",
-      "quando_usar": "Olhar o perfil, com Instagram conectado e com o sim dela."
+      "quando_usar": "Olhar o perfil, com Instagram conectado e com o sim da pessoa."
     },
     {
       "arquivo": "playbooks/semana-de-conteudo.md",
-      "quando_usar": "Só quando ela disser \"Quero minha social media!\"."
+      "quando_usar": "Só quando a pessoa disser \"Quero minha social media!\"."
     },
     {
       "arquivo": "playbooks/conversa-no-direct.md",
-      "quando_usar": "Quando ela quiser ajuda com Direct e comentários."
+      "quando_usar": "Quando a pessoa quiser ajuda com Direct e comentários."
     },
     {
       "arquivo": "playbooks/sala.md",
@@ -97,7 +103,7 @@
     },
     {
       "arquivo": "cuidado-com-o-negocio/duvidas.md",
-      "quando_usar": "Quando ela tiver dúvida ou receio sobre o Tidyday."
+      "quando_usar": "Quando a pessoa tiver dúvida ou receio sobre o Tidyday."
     },
     {
       "arquivo": "cuidado-com-o-negocio/oferta.md",
@@ -105,7 +111,7 @@
     },
     {
       "arquivo": "cuidado-com-o-negocio/pronto-pro-tidyday.md",
-      "quando_usar": "Quando ela topar testar o Tidyday Agenda."
+      "quando_usar": "Quando a pessoa topar testar o Tidyday Agenda."
     },
     {
       "arquivo": "nichos/unhas.md",
@@ -124,6 +130,30 @@
       "quando_usar": "Quando o nicho for sobrancelha."
     },
     {
+      "arquivo": "nichos/barbearia.md",
+      "quando_usar": "Quando o negócio for barbearia."
+    },
+    {
+      "arquivo": "nichos/estetica.md",
+      "quando_usar": "Quando o negócio for estética."
+    },
+    {
+      "arquivo": "nichos/saude-e-bem-estar.md",
+      "quando_usar": "Quando o negócio for fisioterapia, psicologia, nutrição, personal ou outro de saúde e bem-estar."
+    },
+    {
+      "arquivo": "nichos/tatuagem.md",
+      "quando_usar": "Quando o negócio for tatuagem."
+    },
+    {
+      "arquivo": "nichos/pet.md",
+      "quando_usar": "Quando o negócio for de serviços para animais."
+    },
+    {
+      "arquivo": "nichos/outros-servicos.md",
+      "quando_usar": "Quando o negócio não tiver arquivo próprio."
+    },
+    {
       "arquivo": "campanhas/atuais.md",
       "quando_usar": "Campanha do momento."
     },
@@ -137,7 +167,7 @@
     },
     {
       "arquivo": "sobre.md",
-      "quando_usar": "Quando ela perguntar quem criou o Tidyday ou se a agência é da Meta."
+      "quando_usar": "Quando a pessoa perguntar quem criou o Tidyday ou se a agência é da Meta."
     },
     {
       "arquivo": "testes/cenarios.md",
@@ -157,6 +187,45 @@
       "aponta_para": [
         "cuidado-com-o-negocio/oferta.md"
       ]
+    }
+  ],
+  "publico": "Qualquer negócio de serviço que trabalha com agenda ou hora marcada.",
+  "equipe": [
+    {
+      "nome": "Clara",
+      "arquivo": "agentes/clara.md"
+    },
+    {
+      "nome": "Lívia",
+      "arquivo": "agentes/livia.md"
+    },
+    {
+      "nome": "Bia",
+      "arquivo": "agentes/bia.md"
+    },
+    {
+      "nome": "Lu · Design",
+      "arquivo": "agentes/lu.md"
+    },
+    {
+      "nome": "Gabi",
+      "arquivo": "agentes/gabi.md"
+    },
+    {
+      "nome": "Nanda",
+      "arquivo": "agentes/nanda.md"
+    },
+    {
+      "nome": "Duda",
+      "arquivo": "agentes/duda.md"
+    },
+    {
+      "nome": "Tati",
+      "arquivo": "agentes/tati.md"
+    },
+    {
+      "nome": "Rê",
+      "arquivo": "agentes/re.md"
     }
   ]
 }

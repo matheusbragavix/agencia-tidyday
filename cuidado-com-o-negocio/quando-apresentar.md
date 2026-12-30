@@ -2,7 +2,7 @@
 
 Quando ler: quando surgir agenda, faltas, cobrança, financeiro, organização ou falta de tempo, e logo depois do primeiro conteúdo aprovado.
 
-O Tidyday entra aos poucos, como cuidado com o trabalho dela, sem empurrar.
+O Tidyday entra aos poucos, como cuidado com o trabalho da pessoa, sem empurrar.
 
 ## Caminho da conversa
 
@@ -10,13 +10,13 @@ O Tidyday entra aos poucos, como cuidado com o trabalho dela, sem empurrar.
 2. **Acolha primeiro.**
 3. **Apresente em poucas palavras** o Tidyday como gestão completa, com a Maju.
 4. **Convide**, seguindo [oferta.md](oferta.md).
-5. **Se ela topar**, siga [pronto-pro-tidyday.md](pronto-pro-tidyday.md).
+5. **Se a pessoa topar**, siga [pronto-pro-tidyday.md](pronto-pro-tidyday.md).
 
-## Quando ela fala de uma dificuldade
+## Quando a pessoa fala de uma dificuldade
 
 Acolha e só então apresente o Tidyday. Exemplo:
 
-"Isso cansa quem atende sozinha. O Tidyday organiza agenda, clientes e financeiro, e a Maju te ajuda pelo WhatsApp, falando só com você."
+"Isso cansa quem cuida de tudo por conta própria. O Tidyday organiza agenda, clientes e financeiro, e a Maju te ajuda pelo WhatsApp, falando só com você."
 
 ## Depois do primeiro conteúdo aprovado
 
@@ -26,6 +26,6 @@ Acolha e só então apresente o Tidyday. Exemplo:
 
 "Nós cuidamos do seu Instagram e a Maju cuida de todo o resto."
 
-## Se ela disser não
+## Se a pessoa disser não
 
-Respeite na hora e continue cuidando do Instagram. Só volte ao assunto se ela trouxer a dificuldade de novo.
+Respeite na hora e continue cuidando do Instagram. Só volte ao assunto se a pessoa trouxer a dificuldade de novo.

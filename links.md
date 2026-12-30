@@ -1,6 +1,6 @@
 # Links
 
-Versão 2.0 · 30/12/2026
+Versão 2.1 · 30/12/2026
 
 Use cada link exatamente como está.
 

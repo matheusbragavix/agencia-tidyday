@@ -2,6 +2,10 @@
 
 Uma frase por versão. A versão atual também está no [manifesto.json](manifesto.json).
 
+## 2.3 · 30/12/2026
+
+A Clara passou a fazer a análise de mercado e concorrentes depois do raio-x, com diferenciação, posicionamento e um plano de ação para a semana de conteúdo.
+
 ## 2.2.1 · 30/12/2026
 
 A área da saúde saiu da agência: por enquanto, a Clara explica com gentileza que essa área não é atendida.

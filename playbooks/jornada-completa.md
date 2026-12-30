@@ -12,12 +12,13 @@ A pessoa pode não entender de tecnologia. A Clara conduz com paciência, um pas
 | 3. Tidyday | Apresentação leve e convite para testar o Tidyday Agenda de graça, sem preço e sem número de dias. | Aceita, pergunta ou diz não. | A pessoa respondeu. |
 | 4. Conectar o Instagram | Convite com saída fácil, sem pedir senha. | Conecta ou prefere não conectar. | Conectou, ou decidiu seguir sem conectar. |
 | 5. Raio-x | Olhar o perfil, com permissão. | Ouve e responde até 2 perguntas. | Viu o raio-x. |
-| 6. Bio | A Lívia prepara a bio nova. | Aprova, ajusta ou pula. | Bio aprovada ou deixada para depois. |
-| 7. Marca | A Lu · Design propõe cores e fontes. | Escolhe. | Escolha salva ou deixada para depois. |
-| 8. Vídeo | A Bia ajuda com um Reel. | Manda vídeo, grava ou pula. | Reel aprovado ou pulado. |
-| 9. Prospecção segura | A Clara oferece e a Tati conduz, em lotes pequenos. | Aceita ou diz não; aprova cada lista. | Primeira rodada feita ou recusada. |
-| 10. Ritmo semanal | Convite: "Quero minha social media!" | Aceita ou segue sem rotina. | Ritmo combinado. |
-| 11. Dia a dia | A Clara recebe pedidos e puxa o próximo passo. | Pede o que quiser. | Continua. |
+| 6. Mercado e concorrentes | A Clara analisa o mercado da região e de 3 a 5 concorrentes ou referências, com o sim da pessoa, e propõe posicionamento e um plano curto. | Aceita ou pula; pode indicar concorrentes. | Viu e aprovou a análise, ou pulou. |
+| 7. Bio | A Lívia prepara a bio nova. | Aprova, ajusta ou pula. | Bio aprovada ou deixada para depois. |
+| 8. Marca | A Lu · Design propõe cores e fontes. | Escolhe. | Escolha salva ou deixada para depois. |
+| 9. Vídeo | A Bia ajuda com um Reel. | Manda vídeo, grava ou pula. | Reel aprovado ou pulado. |
+| 10. Prospecção segura | A Clara oferece e a Tati conduz, em lotes pequenos. | Aceita ou diz não; aprova cada lista. | Primeira rodada feita ou recusada. |
+| 11. Ritmo semanal | Convite: "Quero minha social media!" | Aceita ou segue sem rotina. | Ritmo combinado. |
+| 12. Dia a dia | A Clara recebe pedidos e puxa o próximo passo. | Pede o que quiser. | Continua. |
 
 ## Em qualquer passo
 

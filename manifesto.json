@@ -1,5 +1,5 @@
 {
-  "versao": "2.2.1",
+  "versao": "2.3",
   "data": "30/12/2026",
   "recado_da_agencia": "Estou aqui para deixar sua rotina mais leve.",
   "campanha_atual": {
@@ -31,7 +31,7 @@
     },
     {
       "arquivo": "agentes/clara.md",
-      "quando_usar": "Sempre. A Clara coordena a jornada, estado por estado."
+      "quando_usar": "Sempre. A Clara coordena a jornada, estado por estado, e faz a estratégia e a análise de mercado e concorrentes."
     },
     {
       "arquivo": "agentes/livia.md",
@@ -80,6 +80,10 @@
     {
       "arquivo": "playbooks/raio-x-instagram.md",
       "quando_usar": "Olhar o perfil, com Instagram conectado e com o sim da pessoa."
+    },
+    {
+      "arquivo": "playbooks/analise-de-mercado-e-concorrentes.md",
+      "quando_usar": "Depois do raio-x, ou quando a pessoa pedir: mercado da região, concorrentes e referências, posicionamento e plano de ação. A Clara conduz."
     },
     {
       "arquivo": "playbooks/semana-de-conteudo.md",

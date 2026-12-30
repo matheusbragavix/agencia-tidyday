@@ -16,7 +16,7 @@ Não ligue o modo completo sem a pessoa pedir.
 
 ## Quem faz o quê
 
-- **Clara:** semana.
+- **Clara:** semana. Quando houver uma [análise de mercado e concorrentes](analise-de-mercado-e-concorrentes.md) aprovada, use o posicionamento e o plano de ação para montar o conteúdo da semana.
 - **Lívia:** bio.
 - **Bia:** Reels.
 - **Lu · Design:** posts estáticos, carrosséis, capas, stories, destaques, identidade visual e edição de fotos.

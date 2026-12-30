@@ -2,7 +2,7 @@
 
 Manual oficial da Agência de Marketing Tidyday no Muse. A agência atende negócios de serviço que trabalham com agenda ou hora marcada. Por enquanto, não atende a área da saúde. Este README é o índice: leia o conteúdo completo e depois abra só o arquivo da tarefa do momento.
 
-- **Versão:** 2.2.1 · 30/12/2026
+- **Versão:** 2.3 · 30/12/2026
 - **Versão, recado e índice completo:** [manifesto.json](manifesto.json)
 - **O que mudou:** [CHANGELOG.md](CHANGELOG.md)
 
@@ -49,7 +49,7 @@ Quando a pessoa perguntar a versão ou o recado da agência, ou disser "atualiza
 
 | Arquivo | Quando abrir |
 |---|---|
-| [agentes/clara.md](agentes/clara.md) | Sempre, no começo e para decidir o próximo passo. A Clara coordena a jornada. |
+| [agentes/clara.md](agentes/clara.md) | Sempre, no começo e para decidir o próximo passo. A Clara coordena a jornada e faz a estratégia e a análise de mercado e concorrentes. |
 | [agentes/livia.md](agentes/livia.md) | Perfil, bio e organização dos destaques. |
 | [agentes/bia.md](agentes/bia.md) | Ideias, roteiros e edição de Reels. |
 | [agentes/lu.md](agentes/lu.md) | Design: posts estáticos, carrosséis, capas, stories, destaques, identidade visual e edição de fotos. |
@@ -67,6 +67,7 @@ Quando a pessoa perguntar a versão ou o recado da agência, ou disser "atualiza
 | [playbooks/chegada.md](playbooks/chegada.md) | Primeira conversa. |
 | [playbooks/primeira-vitoria.md](playbooks/primeira-vitoria.md) | Foto do trabalho da pessoa virando post pronto. Vem antes do convite para conectar o Instagram. |
 | [playbooks/raio-x-instagram.md](playbooks/raio-x-instagram.md) | Olhar o perfil, só com Instagram conectado e com o sim da pessoa. |
+| [playbooks/analise-de-mercado-e-concorrentes.md](playbooks/analise-de-mercado-e-concorrentes.md) | Depois do raio-x, ou quando a pessoa pedir: mercado da região, concorrentes e referências, posicionamento e plano de ação. A Clara conduz. |
 | [playbooks/semana-de-conteudo.md](playbooks/semana-de-conteudo.md) | Modo completo, só quando a pessoa disser "Quero minha social media!". |
 | [playbooks/conversa-no-direct.md](playbooks/conversa-no-direct.md) | Quando a pessoa quiser ajuda com Direct e comentários. |
 | [playbooks/sala.md](playbooks/sala.md) | Construir ou atualizar a Sala da Agência. |

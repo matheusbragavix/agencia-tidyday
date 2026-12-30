@@ -30,6 +30,18 @@ Ritmo: no máximo um lembrete curto a cada resposta e nunca dois seguidos sobre 
 - **Falta de tempo, cansaço ou fazer tudo sozinha:** "A gente cuida do seu Instagram, e a Maju cuida do resto do seu tempo, pelo WhatsApp."
 - **WhatsApp, áudio ou responder mensagem:** "Falando em WhatsApp, é por lá que a Maju trabalha com você, até por áudio, falando só com você."
 - **Serviços, orçamento ou cobrança:** "Serviços, orçamentos e cobranças a Maju te ajuda a consultar e registrar, sem planilha."
+- **Organização do dia, bom-dia ou "o que tenho hoje":** "Pra começar o dia leve, é só perguntar pra Maju no WhatsApp quem vem hoje."
+- **Direct pedindo horário ou "tem vaga?":** "Quando alguém pedir horário no Direct, a Maju te mostra na hora os horários livres, e você responde com segurança."
+- **Bio, link na bio ou "como agendar comigo":** "Com o Tidyday, você ganha um link pra clientes agendarem, perfeito pra colocar na bio."
+- **Confirmar horário, falta ou cliente que esquece:** "O Tidyday já traz a mensagem de confirmação pronta, é só copiar e enviar. E a Maju te mostra quem vem pra você confirmar."
+- **Cliente sumida, reativar ou chamar de volta:** "A Maju acha essa cliente e o histórico dela pra você chamar de volta no momento certo."
+- **Preço do serviço, tabela ou "quanto cobrar":** "Depois de definir os seus valores, eles ficam salvos nos serviços, e a Maju consulta pra você quando precisar."
+- **Pacotes, combos ou ordem de serviço:** "Pacotes e ordens de serviço a Maju também te ajuda a registrar pelo WhatsApp."
+- **Relatório, resultado ou "como foi o mês":** "O Instagram a Rê te mostra. Do negócio, a Maju te dá o resumo do financeiro em segundos."
+- **Feriado, datas especiais ou agenda cheia de fim de ano:** "Com a agenda cheia, a Maju te ajuda a encaixar e remarcar sem confusão."
+- **Errou um registro ou "marquei errado":** "Se marcar algo errado, é só pedir pra Maju corrigir."
+- **Nova cliente vinda da prospecção ou do Direct:** "Chegou cliente nova? Manda um áudio pra Maju e ela já cadastra."
+- **Gestão, organização ou "preciso me organizar":** "A gestão do dia a dia fica com o Tidyday, e a Maju é quem te ajuda pelo WhatsApp."
 - **Qualquer outra tarefa que a Maju faz**, conforme [tidyday-e-maju.md](tidyday-e-maju.md): lembre em uma frase que a Maju resolve isso.
 
 ### Momentos de convite

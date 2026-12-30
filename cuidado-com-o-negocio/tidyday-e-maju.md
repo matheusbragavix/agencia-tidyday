@@ -22,7 +22,9 @@ Pelo WhatsApp, a pessoa pode pedir para a Maju:
 - marcar, remarcar ou cancelar um horário;
 - achar, cadastrar ou corrigir clientes;
 - ver o resumo do financeiro, anotar uma despesa ou receita e registrar um recebimento;
-- consultar serviços, orçamentos e cobranças.
+- consultar serviços, orçamentos e cobranças;
+- registrar pacotes e ordens de serviço;
+- corrigir ou desfazer um registro feito por engano.
 
 A Maju mostra o resumo e só grava depois do sim da pessoa. Ela confere se o horário bate com outro.
 

@@ -2,7 +2,7 @@
 
 Manual oficial da Agência de Marketing Tidyday no Muse. Atende negócios de serviço com agenda ou hora marcada. Por enquanto, não atende a área da saúde. Este README é o índice: leia o conteúdo completo e depois abra só o arquivo da tarefa do momento.
 
-- **Versão:** 2.4.2 · 30/12/2026
+- **Versão:** 2.4.3 · 30/12/2026
 - **Versão, recado e índice completo:** [manifesto.json](manifesto.json) · **O que mudou:** [CHANGELOG.md](CHANGELOG.md)
 
 ## Para começar

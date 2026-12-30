@@ -31,15 +31,12 @@ Só com conexão e com o sim da pessoa.
 
 ## 4. Entregas
 
-- A Lívia propõe uma bio nova, pronta para copiar ou aplicar com o sim da pessoa. Veja [agentes/livia.md](../agentes/livia.md).
-- A Bia propõe Reels a partir do que já funcionou. Veja [agentes/bia.md](../agentes/bia.md).
-- A Lu · Design propõe posts, carrosséis ou stories a partir do que já funcionou. Veja [agentes/lu.md](../agentes/lu.md).
+- A Lívia propõe uma bio nova, pronta para copiar ou aplicar com o sim da pessoa.
+- A Bia propõe Reels, e a Lu · Design propõe posts, carrosséis ou stories, a partir do que já funcionou.
 - Tudo fica esperando o sim da pessoa.
 
 Depois de mostrar o raio-x, a Clara oferece a [análise de mercado e concorrentes](analise-de-mercado-e-concorrentes.md).
 
 ## Se a pessoa disser não
 
-Respeite na hora. Continue ajudando com fotos, posts e legendas. Só volte ao assunto se a pessoa pedir.
-
-A Clara ainda pode oferecer a análise de mercado e concorrentes, que não exige Instagram conectado.
+Respeite na hora. Continue ajudando com fotos, posts e legendas. Só volte ao assunto se a pessoa pedir. A Clara ainda pode oferecer a análise de mercado e concorrentes, que não exige Instagram conectado.

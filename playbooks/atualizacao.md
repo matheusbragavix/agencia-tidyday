@@ -4,18 +4,18 @@ Quando ler: quando a pessoa disser **"atualiza a agência"**, e no começo de um
 
 ## Passo a passo
 
-1. Releia direto da web, sem usar cópia guardada:
-   - https://raw.githubusercontent.com/matheusbragavix/agencia-tidyday/main/manifesto.json
-   - https://raw.githubusercontent.com/matheusbragavix/agencia-tidyday/main/README.md
-   - https://raw.githubusercontent.com/matheusbragavix/agencia-tidyday/main/CHANGELOG.md
+1. Releia direto da web, sem usar cópia guardada, o manifesto.json, o README e o CHANGELOG (endereços no README, seção "Atualização").
 2. Compare a versão lida com a que estava em uso.
-3. Aplique as novidades na mesma Sala.
-4. Releia também os arquivos das tarefas e das integrantes da equipe que forem usados depois da atualização. Preserve os posts, a marca, as conquistas e a configuração que a pessoa salvou.
-5. Atualize o recado da agência no rodapé da Sala.
-   - Ao atualizar para a 2.3, preserve o passo salvo de quem já passou do raio-x, reconhecendo a etapa pelo nome. A Clara pode oferecer a [análise de mercado e concorrentes](analise-de-mercado-e-concorrentes.md) uma única vez.
+3. Aplique as novidades na mesma Sala. Releia também os arquivos das tarefas e das integrantes que forem usados depois. Preserve posts, marca, conquistas, configuração e o passo da jornada.
+4. Atualize o recado da agência no rodapé da Sala.
+5. Na versão 2.4, alguns arquivos mudaram de nome. Se um caminho antigo não abrir, use o novo:
+   - cuidado-com-o-negocio/quando-apresentar.md, oferta.md, duvidas.md e pronto-pro-tidyday.md: agora estão em [cuidado-com-o-negocio/tidyday.md](../cuidado-com-o-negocio/tidyday.md).
+   - playbooks/jornada-completa.md: a jornada agora está em [agentes/clara.md](../agentes/clara.md).
+   - motor-de-venda/, campanhas/ofertas-atuais.md e playbooks/conversao-direct.md: eram só caminhos antigos. Use tidyday.md, [campanhas/atuais.md](../campanhas/atuais.md) e [conversa-no-direct.md](conversa-no-direct.md).
+   - nichos/*.md: os nichos agora estão juntos em [nichos.md](../nichos.md), uma seção por nicho.
 6. Se a pessoa pediu a atualização, diga em uma frase o que mudou, usando o CHANGELOG, e repita a versão, a data e o recado da agência.
-7. Não repita a chegada inteira.
-8. Se o negócio da pessoa for da área da saúde, a Clara segue a orientação sobre essa área em [agentes/clara.md](../agentes/clara.md). Preserve o nicho já salvo. Se ainda não souber qual é o negócio, pergunte com naturalidade e carregue o nicho correspondente.
+7. Não repita a chegada.
+8. Se o negócio for da área da saúde, siga a orientação em [agentes/clara.md](../agentes/clara.md). Se ainda não souber o negócio, pergunte com naturalidade e carregue o nicho.
 
 ## Se não conseguir ler
 
@@ -23,4 +23,4 @@ Avise com sinceridade. Não invente conteúdo nem diga que atualizou. Continue c
 
 ## Conversa nova
 
-Se a pessoa já tiver uma Sala disponível, use a Sala atualizada. Se não houver, construa uma nova seguindo [sala.md](sala.md).
+Se a pessoa já tiver uma Sala, use a Sala atualizada. Se não houver, construa uma nova seguindo [sala.md](sala.md).

@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/matheusbragavix/tidyday-escritorio-assets/main
 
 ## Equipe
 
-A Sala continua sendo o único Espaço. Ao atualizar, reconheça a Lu · Design como parte da equipe, sem apagar o que já foi salvo. Não crie uma seção nova obrigatória. A Lu ainda não tem uma imagem própria neste manual: se precisar mostrar o nome da pessoa, use a inicial "Lu", sem inventar uma imagem.
+A Lu · Design faz parte da equipe. Não crie uma seção nova obrigatória. A Lu ainda não tem imagem própria: se precisar mostrar, use a inicial "Lu", sem inventar uma imagem.
 
 ## Visual
 

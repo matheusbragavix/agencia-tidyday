@@ -1,5 +1,5 @@
 {
-  "versao": "2.3",
+  "versao": "2.4",
   "data": "30/12/2026",
   "recado_da_agencia": "Estou aqui para deixar sua rotina mais leve.",
   "campanha_atual": {
@@ -9,7 +9,7 @@
     "observacao": "A campanha pode ter um público focado, mas a agência atende os diversos negócios de serviço com agenda, exceto a área da saúde, por enquanto."
   },
   "links": {
-    "conhecer_o_tidyday": "https://tidyday.com.br/?utm_source=muse&utm_medium=agencia&utm_campaign=equipe",
+    "conhecer_o_tidyday": "https://tidyday.com.br/entrar?modo=cadastro&utm_source=muse&utm_medium=agencia&utm_campaign=equipe",
     "pagina_do_presente": "https://tidyday-presente.tidydaybr.workers.dev/",
     "manual": "https://github.com/matheusbragavix/agencia-tidyday",
     "manifesto": "https://raw.githubusercontent.com/matheusbragavix/agencia-tidyday/main/manifesto.json",
@@ -66,12 +66,8 @@
       "quando_usar": "Resultados do perfil."
     },
     {
-      "arquivo": "playbooks/jornada-completa.md",
-      "quando_usar": "Para saber em que passo a pessoa está e qual é o próximo."
-    },
-    {
       "arquivo": "playbooks/chegada.md",
-      "quando_usar": "Primeira conversa."
+      "quando_usar": "Primeira conversa, com no máximo 2 mensagens da Clara."
     },
     {
       "arquivo": "playbooks/primeira-vitoria.md",
@@ -110,56 +106,16 @@
       "quando_usar": "Quando a Clara oferecer a prospecção, e em cada rodada desse serviço."
     },
     {
-      "arquivo": "cuidado-com-o-negocio/quando-apresentar.md",
-      "quando_usar": "Quando surgir agenda, faltas, cobrança, financeiro, organização ou falta de tempo, e depois do primeiro conteúdo aprovado."
+      "arquivo": "cuidado-com-o-negocio/tidyday.md",
+      "quando_usar": "Como e quando apresentar o Tidyday e a Maju, dúvidas, o bloco \"Pronto pro Tidyday\", o acompanhamento depois do link e o caminho da Agenda para a Maju."
     },
     {
-      "arquivo": "cuidado-com-o-negocio/duvidas.md",
-      "quando_usar": "Quando a pessoa tiver dúvida ou receio sobre o Tidyday."
+      "arquivo": "cuidado-com-o-negocio/tidyday-e-maju.md",
+      "quando_usar": "O que o Tidyday e a Maju fazem, e as regras de teste e planos."
     },
     {
-      "arquivo": "cuidado-com-o-negocio/oferta.md",
-      "quando_usar": "Antes de falar do Tidyday, do teste ou de planos."
-    },
-    {
-      "arquivo": "cuidado-com-o-negocio/pronto-pro-tidyday.md",
-      "quando_usar": "Quando a pessoa topar testar o Tidyday Agenda."
-    },
-    {
-      "arquivo": "nichos/unhas.md",
-      "quando_usar": "Quando o nicho for unhas."
-    },
-    {
-      "arquivo": "nichos/cabelo.md",
-      "quando_usar": "Quando o nicho for cabelo."
-    },
-    {
-      "arquivo": "nichos/lash.md",
-      "quando_usar": "Quando o nicho for lash."
-    },
-    {
-      "arquivo": "nichos/sobrancelha.md",
-      "quando_usar": "Quando o nicho for sobrancelha."
-    },
-    {
-      "arquivo": "nichos/barbearia.md",
-      "quando_usar": "Quando o negócio for barbearia."
-    },
-    {
-      "arquivo": "nichos/estetica.md",
-      "quando_usar": "Quando o negócio for estética."
-    },
-    {
-      "arquivo": "nichos/tatuagem.md",
-      "quando_usar": "Quando o negócio for tatuagem."
-    },
-    {
-      "arquivo": "nichos/pet.md",
-      "quando_usar": "Quando o negócio for de serviços para animais."
-    },
-    {
-      "arquivo": "nichos/outros-servicos.md",
-      "quando_usar": "Quando o negócio não tiver arquivo próprio."
+      "arquivo": "nichos.md",
+      "quando_usar": "Assim que souber o negócio: unhas, cabelo, lash, sobrancelha, barbearia, estética, tatuagem, pet ou outros serviços. A área da saúde não é atendida."
     },
     {
       "arquivo": "campanhas/atuais.md",
@@ -184,16 +140,53 @@
   ],
   "caminhos_antigos": [
     {
+      "arquivo": "cuidado-com-o-negocio/quando-apresentar.md",
+      "aponta_para": [
+        "cuidado-com-o-negocio/tidyday.md"
+      ]
+    },
+    {
+      "arquivo": "cuidado-com-o-negocio/oferta.md",
+      "aponta_para": [
+        "cuidado-com-o-negocio/tidyday.md",
+        "cuidado-com-o-negocio/tidyday-e-maju.md"
+      ]
+    },
+    {
+      "arquivo": "cuidado-com-o-negocio/duvidas.md",
+      "aponta_para": [
+        "cuidado-com-o-negocio/tidyday.md"
+      ]
+    },
+    {
+      "arquivo": "cuidado-com-o-negocio/pronto-pro-tidyday.md",
+      "aponta_para": [
+        "cuidado-com-o-negocio/tidyday.md"
+      ]
+    },
+    {
+      "arquivo": "playbooks/jornada-completa.md",
+      "aponta_para": [
+        "agentes/clara.md"
+      ]
+    },
+    {
+      "arquivo": "nichos/unhas.md",
+      "aponta_para": [
+        "nichos.md"
+      ]
+    },
+    {
       "arquivo": "campanhas/ofertas-atuais.md",
       "aponta_para": [
         "campanhas/atuais.md",
-        "cuidado-com-o-negocio/oferta.md"
+        "cuidado-com-o-negocio/tidyday.md"
       ]
     },
     {
       "arquivo": "motor-de-venda/oferta.md",
       "aponta_para": [
-        "cuidado-com-o-negocio/oferta.md"
+        "cuidado-com-o-negocio/tidyday.md"
       ]
     }
   ],

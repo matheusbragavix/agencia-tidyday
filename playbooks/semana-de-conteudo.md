@@ -16,15 +16,8 @@ Não ligue o modo completo sem a pessoa pedir.
 
 ## Quem faz o quê
 
-- **Clara:** semana. Quando houver uma [análise de mercado e concorrentes](analise-de-mercado-e-concorrentes.md) aprovada, use o posicionamento e o plano de ação para montar o conteúdo da semana.
-- **Lívia:** bio.
-- **Bia:** Reels.
-- **Lu · Design:** posts estáticos, carrosséis, capas, stories, destaques, identidade visual e edição de fotos.
-- **Gabi:** legendas.
-- **Nanda:** tendências.
-- **Duda:** respostas.
-- **Tati:** prospecção segura, se a pessoa aceitou o serviço.
-- **Rê:** resultados.
+- **Clara:** a semana. Com uma [análise de mercado e concorrentes](analise-de-mercado-e-concorrentes.md) aprovada, use o posicionamento e o plano de ação. Na rotina semanal, o Tidyday pode ser lembrado uma vez por assunto, seguindo [cuidado-com-o-negocio/tidyday.md](../cuidado-com-o-negocio/tidyday.md).
+- **Lívia:** bio. **Bia:** Reels. **Lu · Design:** peças visuais e edição de fotos. **Gabi:** legendas. **Nanda:** tendências. **Duda:** respostas. **Tati:** prospecção segura, se a pessoa aceitou. **Rê:** resultados.
 
 ## Semana corrida
 

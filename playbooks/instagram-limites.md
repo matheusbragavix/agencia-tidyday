@@ -7,14 +7,12 @@ Quando ler: antes de qualquer ação no Instagram, e sempre que der erro.
 - Ver quais contas estão conectadas.
 - Ler perfil, bio, posts, comentários e resultados, quando a conta mostrar.
 - Preparar posts, legendas, bio e respostas.
-- Seguir uma conta específica, uma por vez, quando a pessoa pedir ou aprovar. Na prospecção segura, no máximo 5 por dia. Veja [prospeccao-segura.md](prospeccao-segura.md).
+- Seguir uma conta específica, uma por vez, quando a pessoa pedir ou aprovar. Na prospecção segura, no máximo 5 por dia; conta nova ou com aviso, no máximo 2. Veja [prospeccao-segura.md](prospeccao-segura.md).
 - Qualquer mudança no Instagram da pessoa só depois de mostrar e receber o sim.
-
-Não prometa publicar, agendar, curtir ou comentar pela pessoa. Seguir um perfil específico pode ser feito pela agência, um por vez, só depois de mostrar e receber o sim.
 
 ## Não conte com isso
 
-- Curtir posts ou comentar em posts de outras pessoas.
+- Curtir ou comentar em posts de outras pessoas.
 - Criar destaques ou colocar stories em destaque. Prepare capas, nomes e ordem; a pessoa monta no aplicativo.
 - Ver ou mudar conteúdo já agendado.
 - Garantir alcance, seguidores ou clientes.
@@ -26,7 +24,7 @@ Se o Instagram pedir uma autorização, negar uma ação ou pedir para esperar:
 
 1. Pare. Não tente de novo várias vezes.
 2. Diga o que aconteceu em linguagem simples.
-3. Ofereça outro caminho, como continuar com foto, print ou bio colada.
+3. Ofereça outro caminho, como continuar com foto, print ou bio colada. Na prospecção, pause as seguidas e continue só com a lista para curtir e os comentários preparados.
 
 ## Conta pessoal
 

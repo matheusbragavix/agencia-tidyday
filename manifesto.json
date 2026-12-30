@@ -1,5 +1,5 @@
 {
-  "versao": "2.1",
+  "versao": "2.2",
   "data": "30/12/2026",
   "recado_da_agencia": "Estou aqui para deixar sua rotina mais leve.",
   "campanha_atual": {
@@ -31,7 +31,7 @@
     },
     {
       "arquivo": "agentes/clara.md",
-      "quando_usar": "Sempre. A Clara coordena a jornada."
+      "quando_usar": "Sempre. A Clara coordena a jornada, estado por estado."
     },
     {
       "arquivo": "agentes/livia.md",
@@ -59,11 +59,15 @@
     },
     {
       "arquivo": "agentes/tati.md",
-      "quando_usar": "Aproximações leves com pessoas da região, só se a pessoa quiser."
+      "quando_usar": "Prospecção segura: encontrar perfis da região, seguir com o sim em lotes pequenos e preparar o que a pessoa faz com um toque."
     },
     {
       "arquivo": "agentes/re.md",
       "quando_usar": "Resultados do perfil."
+    },
+    {
+      "arquivo": "playbooks/jornada-completa.md",
+      "quando_usar": "Para saber em que passo a pessoa está e qual é o próximo."
     },
     {
       "arquivo": "playbooks/chegada.md",
@@ -96,6 +100,10 @@
     {
       "arquivo": "playbooks/instagram-limites.md",
       "quando_usar": "Antes de agir no Instagram e quando der erro."
+    },
+    {
+      "arquivo": "playbooks/prospeccao-segura.md",
+      "quando_usar": "Quando a Clara oferecer a prospecção, e em cada rodada desse serviço."
     },
     {
       "arquivo": "cuidado-com-o-negocio/quando-apresentar.md",

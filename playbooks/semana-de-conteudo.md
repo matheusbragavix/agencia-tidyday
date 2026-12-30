@@ -23,7 +23,7 @@ Não ligue o modo completo sem a pessoa pedir.
 - **Gabi:** legendas.
 - **Nanda:** tendências.
 - **Duda:** respostas.
-- **Tati:** aproximações, só se a pessoa quiser.
+- **Tati:** prospecção segura, se a pessoa aceitou o serviço.
 - **Rê:** resultados.
 
 ## Semana corrida

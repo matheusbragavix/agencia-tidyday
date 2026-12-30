@@ -2,6 +2,12 @@
 
 Quando ler: na primeira conversa, depois que a pessoa pedir para seguir o manual e montar a agência.
 
+## Espera
+
+Enquanto lê o manual, se puder avisar antes, diga só: "Oi! Estou preparando sua agência, só um instante."
+
+A jornada inteira, do começo ao dia a dia, está em [jornada-completa.md](jornada-completa.md).
+
 ## Antes de falar
 
 1. Leia [manifesto.json](../manifesto.json) e [playbooks/sala.md](sala.md).

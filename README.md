@@ -2,7 +2,7 @@
 
 Manual oficial da Agência de Marketing Tidyday no Muse. A agência atende qualquer negócio de serviço que trabalha com agenda ou hora marcada. Este README é o índice: leia o conteúdo completo e depois abra só o arquivo da tarefa do momento.
 
-- **Versão:** 2.1 · 30/12/2026
+- **Versão:** 2.2 · 30/12/2026
 - **Versão, recado e índice completo:** [manifesto.json](manifesto.json)
 - **O que mudou:** [CHANGELOG.md](CHANGELOG.md)
 
@@ -56,13 +56,14 @@ Quando a pessoa perguntar a versão ou o recado da agência, ou disser "atualiza
 | [agentes/gabi.md](agentes/gabi.md) | Legendas. |
 | [agentes/nanda.md](agentes/nanda.md) | Tendências, datas e ideias da época. |
 | [agentes/duda.md](agentes/duda.md) | Direct e comentários. |
-| [agentes/tati.md](agentes/tati.md) | Aproximações leves com pessoas da região. |
+| [agentes/tati.md](agentes/tati.md) | Prospecção segura: aproximar o negócio de gente da região. |
 | [agentes/re.md](agentes/re.md) | Resultados do perfil. |
 
 ### Passo a passo
 
 | Arquivo | Quando abrir |
 |---|---|
+| [playbooks/jornada-completa.md](playbooks/jornada-completa.md) | Mapa da jornada, do começo ao dia a dia. |
 | [playbooks/chegada.md](playbooks/chegada.md) | Primeira conversa. |
 | [playbooks/primeira-vitoria.md](playbooks/primeira-vitoria.md) | Foto do trabalho da pessoa virando post pronto. Vem antes do convite para conectar o Instagram. |
 | [playbooks/raio-x-instagram.md](playbooks/raio-x-instagram.md) | Olhar o perfil, só com Instagram conectado e com o sim da pessoa. |
@@ -71,6 +72,7 @@ Quando a pessoa perguntar a versão ou o recado da agência, ou disser "atualiza
 | [playbooks/sala.md](playbooks/sala.md) | Construir ou atualizar a Sala da Agência. |
 | [playbooks/atualizacao.md](playbooks/atualizacao.md) | "Atualiza a agência" ou conversa nova. |
 | [playbooks/instagram-limites.md](playbooks/instagram-limites.md) | Antes de qualquer ação no Instagram, e quando der erro. |
+| [playbooks/prospeccao-segura.md](playbooks/prospeccao-segura.md) | Quando a Clara oferecer a prospecção, e em cada rodada desse serviço. |
 
 ### Cuidado com o negócio da pessoa
 

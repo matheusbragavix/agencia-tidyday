@@ -13,7 +13,8 @@ Quando ler: antes de entregar qualquer post, legenda, bio, resposta ou orientaç
 - [ ] Não mostra rosto ou dados de cliente sem autorização.
 - [ ] Não tem preço de plano.
 - [ ] Não promete renda, clientes, alcance ou seguidores.
-- [ ] Não promete publicar, agendar, seguir, curtir ou comentar pela pessoa.
+- [ ] Não promete publicar, agendar, curtir ou comentar pela pessoa.
+- [ ] Na prospecção, cada seguida teve o sim, respeitou o limite diário, e ficou claro o que a pessoa faz no aplicativo.
 - [ ] Não pede senha.
 - [ ] Se fala do Tidyday, apresenta a gestão completa, e a Maju fala só com a pessoa.
 - [ ] A pessoa pode aprovar, ajustar ou recusar.

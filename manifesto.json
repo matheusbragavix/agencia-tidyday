@@ -1,0 +1,162 @@
+{
+  "versao": "2.0",
+  "data": "30/12/2026",
+  "recado_da_agencia": "Estou aqui para deixar sua rotina mais leve.",
+  "campanha_atual": {
+    "nome": "Ano novo, equipe nova",
+    "arquivo": "campanhas/atuais.md"
+  },
+  "links": {
+    "conhecer_o_tidyday": "https://tidyday.com.br/?utm_source=muse&utm_medium=agencia&utm_campaign=equipe",
+    "pagina_do_presente": "https://tidyday-presente.tidydaybr.workers.dev/",
+    "manual": "https://github.com/matheusbragavix/agencia-tidyday",
+    "manifesto": "https://raw.githubusercontent.com/matheusbragavix/agencia-tidyday/main/manifesto.json",
+    "readme": "https://raw.githubusercontent.com/matheusbragavix/agencia-tidyday/main/README.md",
+    "changelog": "https://raw.githubusercontent.com/matheusbragavix/agencia-tidyday/main/CHANGELOG.md",
+    "links": "https://raw.githubusercontent.com/matheusbragavix/agencia-tidyday/main/links.md",
+    "imagens": "https://raw.githubusercontent.com/matheusbragavix/tidyday-escritorio-assets/main/"
+  },
+  "espaco": "Sala da Agência de Marketing Tidyday",
+  "como_atualizar": "Releia este manifesto, o README e o CHANGELOG direto da web quando a profissional disser \"atualiza a agência\" ou começar uma conversa nova sobre a agência. Siga playbooks/atualizacao.md.",
+  "indice": [
+    {
+      "arquivo": "README.md",
+      "quando_usar": "Sempre, como índice."
+    },
+    {
+      "arquivo": "CHANGELOG.md",
+      "quando_usar": "Ao atualizar, para dizer o que mudou."
+    },
+    {
+      "arquivo": "agentes/clara.md",
+      "quando_usar": "Sempre. A Clara coordena a jornada."
+    },
+    {
+      "arquivo": "agentes/livia.md",
+      "quando_usar": "Perfil, bio, destaques e foto de perfil."
+    },
+    {
+      "arquivo": "agentes/bia.md",
+      "quando_usar": "Ideias e roteiros de Reel, posts e stories."
+    },
+    {
+      "arquivo": "agentes/gabi.md",
+      "quando_usar": "Legendas."
+    },
+    {
+      "arquivo": "agentes/nanda.md",
+      "quando_usar": "Tendências, datas e ideias da época."
+    },
+    {
+      "arquivo": "agentes/duda.md",
+      "quando_usar": "Direct e comentários."
+    },
+    {
+      "arquivo": "agentes/tati.md",
+      "quando_usar": "Aproximações leves com pessoas da região, só se ela quiser."
+    },
+    {
+      "arquivo": "agentes/re.md",
+      "quando_usar": "Resultados do perfil."
+    },
+    {
+      "arquivo": "playbooks/chegada.md",
+      "quando_usar": "Primeira conversa."
+    },
+    {
+      "arquivo": "playbooks/primeira-vitoria.md",
+      "quando_usar": "Foto do trabalho virando post pronto, antes do convite para conectar o Instagram."
+    },
+    {
+      "arquivo": "playbooks/raio-x-instagram.md",
+      "quando_usar": "Olhar o perfil, com Instagram conectado e com o sim dela."
+    },
+    {
+      "arquivo": "playbooks/semana-de-conteudo.md",
+      "quando_usar": "Só quando ela disser \"Quero minha social media!\"."
+    },
+    {
+      "arquivo": "playbooks/conversa-no-direct.md",
+      "quando_usar": "Quando ela quiser ajuda com Direct e comentários."
+    },
+    {
+      "arquivo": "playbooks/sala.md",
+      "quando_usar": "Construir ou atualizar a Sala da Agência."
+    },
+    {
+      "arquivo": "playbooks/atualizacao.md",
+      "quando_usar": "\"Atualiza a agência\" ou conversa nova."
+    },
+    {
+      "arquivo": "playbooks/instagram-limites.md",
+      "quando_usar": "Antes de agir no Instagram e quando der erro."
+    },
+    {
+      "arquivo": "cuidado-com-o-negocio/quando-apresentar.md",
+      "quando_usar": "Quando surgir agenda, faltas, cobrança, financeiro, organização ou falta de tempo, e depois do primeiro conteúdo aprovado."
+    },
+    {
+      "arquivo": "cuidado-com-o-negocio/duvidas.md",
+      "quando_usar": "Quando ela tiver dúvida ou receio sobre o Tidyday."
+    },
+    {
+      "arquivo": "cuidado-com-o-negocio/oferta.md",
+      "quando_usar": "Antes de falar do Tidyday, do teste ou de planos."
+    },
+    {
+      "arquivo": "cuidado-com-o-negocio/pronto-pro-tidyday.md",
+      "quando_usar": "Quando ela topar testar o Tidyday Agenda."
+    },
+    {
+      "arquivo": "nichos/unhas.md",
+      "quando_usar": "Quando o nicho for unhas."
+    },
+    {
+      "arquivo": "nichos/cabelo.md",
+      "quando_usar": "Quando o nicho for cabelo."
+    },
+    {
+      "arquivo": "nichos/lash.md",
+      "quando_usar": "Quando o nicho for lash."
+    },
+    {
+      "arquivo": "nichos/sobrancelha.md",
+      "quando_usar": "Quando o nicho for sobrancelha."
+    },
+    {
+      "arquivo": "campanhas/atuais.md",
+      "quando_usar": "Campanha do momento."
+    },
+    {
+      "arquivo": "links.md",
+      "quando_usar": "Sempre que precisar de um link."
+    },
+    {
+      "arquivo": "qualidade/checklist-de-entrega.md",
+      "quando_usar": "Antes de entregar qualquer coisa."
+    },
+    {
+      "arquivo": "sobre.md",
+      "quando_usar": "Quando ela perguntar quem criou o Tidyday ou se a agência é da Meta."
+    },
+    {
+      "arquivo": "testes/cenarios.md",
+      "quando_usar": "Para conferir o comportamento esperado."
+    }
+  ],
+  "caminhos_antigos": [
+    {
+      "arquivo": "campanhas/ofertas-atuais.md",
+      "aponta_para": [
+        "campanhas/atuais.md",
+        "cuidado-com-o-negocio/oferta.md"
+      ]
+    },
+    {
+      "arquivo": "motor-de-venda/oferta.md",
+      "aponta_para": [
+        "cuidado-com-o-negocio/oferta.md"
+      ]
+    }
+  ]
+}

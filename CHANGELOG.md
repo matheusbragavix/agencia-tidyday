@@ -2,6 +2,10 @@
 
 Uma frase por versão. A versão atual também está no [manifesto.json](manifesto.json).
 
+## 2.4.2 · 30/12/2026
+
+A Maju passa a estar sempre presente: lembretes curtos por gatilho de assunto (grana, clientes, agenda, tempo, WhatsApp, serviços) em toda conversa, além dos convites, inclusive ao fechar cada entrega.
+
 ## 2.4.1 · 30/12/2026
 
 Na chegada, a Clara se apresenta, conta como a equipe ajuda no dia a dia e convida para conectar o Instagram, sem pedir foto; o raio-x vem antes da primeira vitória quando a pessoa conecta.

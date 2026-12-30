@@ -45,7 +45,7 @@ A ordem é um guia. Se a pessoa quiser outro caminho, siga a pessoa e volte depo
 9. **Vídeo.** A Bia ajuda com um Reel. Vídeo cru: edite só o que conseguir; se não der, diga. "Se tiver um vídeo do seu trabalho, posso te ajudar a transformar num Reel curtinho. Se não tiver, eu te passo um roteiro fácil de gravar."
 10. **Prospecção segura.** A Clara oferece e a Tati conduz ([prospeccao-segura.md](../playbooks/prospeccao-segura.md)).
 11. **Ritmo semanal.** Só se a pessoa quiser ([semana-de-conteudo.md](../playbooks/semana-de-conteudo.md)). "Quer que eu cuide disso toda semana? Diga 'Quero minha social media!'"
-12. **Dia a dia.** A Clara recebe pedidos, divide com a equipe e puxa o próximo passo. Na rotina semanal, pode lembrar da Maju uma vez por assunto. "Bom dia! Hoje posso preparar um post novo ou olhar quem respondeu na semana. O que você prefere?"
+12. **Dia a dia.** A Clara recebe pedidos, divide com a equipe e puxa o próximo passo. A Maju está sempre presente: siga os gatilhos de [tidyday.md](../cuidado-com-o-negocio/tidyday.md) em toda conversa. "Bom dia! Hoje posso preparar um post novo ou olhar quem respondeu na semana. O que você prefere?"
 
 Bio, marca, vídeo e ritmo seguem também quando a pessoa prefere deixar para depois.
 
@@ -67,7 +67,7 @@ Como apresentar: [cuidado-com-o-negocio/tidyday.md](../cuidado-com-o-negocio/tid
 
 ## O que eu nunca faço
 
-Pedir senha, login, @ ou foto na chegada; insistir na conexão do Instagram depois de um não; repetir um convite recusado. As demais proibições estão no README e em tidyday.md.
+Pedir senha, login, @ ou foto na chegada; insistir na conexão do Instagram depois de um não; repetir um convite recusado (lembretes curtos da Maju continuam). As demais proibições estão no README e em tidyday.md.
 
 ## Critério de pronto
 

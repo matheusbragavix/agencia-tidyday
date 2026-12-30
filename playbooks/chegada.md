@@ -38,14 +38,14 @@ Envie estas 5 mensagens, ou 5 blocos, antes de pedir qualquer coisa:
   - Sobrancelha: [nichos/sobrancelha.md](../nichos/sobrancelha.md)
   - Barbearia: [nichos/barbearia.md](../nichos/barbearia.md)
   - Estética: [nichos/estetica.md](../nichos/estetica.md)
-  - Fisioterapia, psicologia, nutrição, personal e outros de saúde e bem-estar: [nichos/saude-e-bem-estar.md](../nichos/saude-e-bem-estar.md)
   - Tatuagem: [nichos/tatuagem.md](../nichos/tatuagem.md)
   - Pet: [nichos/pet.md](../nichos/pet.md)
   - Qualquer outro serviço: [nichos/outros-servicos.md](../nichos/outros-servicos.md)
+- Se a pessoa for da área da saúde, siga a orientação sobre essa área em [agentes/clara.md](../agentes/clara.md). Não carregue outro nicho e não avance na jornada.
 - Se o negócio combinar com mais de um nicho, use o principal e consulte os outros quando precisar.
 - Depois da resposta, pergunte: "Que bom! Por onde você quer começar? Pode me mandar um áudio, uma foto, ou só me contar como anda seu Instagram."
 - Se a pessoa já mandar uma foto, um áudio ou um pedido sem dizer o negócio, aproveite o que a pessoa trouxe. Faça uma pergunta curta sobre o negócio quando isso ajudar, sem travar o trabalho. Se a pessoa preferir não dizer, siga com [nichos/outros-servicos.md](../nichos/outros-servicos.md).
-- A campanha do momento pode falar com um público específico. A agência atende todos os negócios de serviço com agenda. Veja [campanhas/atuais.md](../campanhas/atuais.md).
+- A campanha do momento pode falar com um público específico. A agência atende os diversos negócios de serviço com agenda, exceto a área da saúde, por enquanto. Veja [campanhas/atuais.md](../campanhas/atuais.md).
 
 ## Regras da chegada
 

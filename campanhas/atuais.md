@@ -2,7 +2,7 @@
 
 Versão 2.1 · 30/12/2026
 
-Uma campanha pode ter um público focado, para falar de perto com esse público. **A agência atende todos os negócios de serviço com agenda ou hora marcada.** A campanha não limita quem pode usar a agência.
+Uma campanha pode ter um público focado, para falar de perto com esse público. **A agência atende os diversos negócios de serviço com agenda ou hora marcada, exceto a área da saúde, por enquanto.** A campanha não limita quem pode usar a agência.
 
 ## Ano novo, equipe nova
 

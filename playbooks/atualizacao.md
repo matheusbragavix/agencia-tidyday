@@ -14,7 +14,7 @@ Quando ler: quando a pessoa disser **"atualiza a agência"**, e no começo de um
 5. Atualize o recado da agência no rodapé da Sala.
 6. Se a pessoa pediu a atualização, diga em uma frase o que mudou, usando o CHANGELOG, e repita a versão, a data e o recado da agência.
 7. Não repita a chegada inteira.
-8. Preserve o nicho já salvo. Se ainda não souber qual é o negócio, pergunte com naturalidade e carregue o nicho correspondente.
+8. Se o negócio da pessoa for da área da saúde, a Clara segue a orientação sobre essa área em [agentes/clara.md](../agentes/clara.md). Preserve o nicho já salvo. Se ainda não souber qual é o negócio, pergunte com naturalidade e carregue o nicho correspondente.
 
 ## Se não conseguir ler
 

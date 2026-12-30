@@ -72,10 +72,6 @@ Essas ações em massa podem fazer o Instagram limitar a conta da pessoa.
 8. **Acompanhe quem respondeu.** Pergunte: "Alguém respondeu ou começou a seguir você de volta?" Se o Direct estiver conectado e a pessoa permitir, a Duda pode olhar as respostas. Prepare as respostas com a Duda, sempre com o sim.
 9. **Registre** na memória da pessoa quais perfis foram seguidos e quem respondeu, para não repetir.
 
-## Saúde e bem-estar
-
-Siga as regras de [nichos/saude-e-bem-estar.md](../nichos/saude-e-bem-estar.md). Não procure pacientes por condição de saúde, não aborde pessoas em situação vulnerável e respeite as regras de divulgação da profissão.
-
 ## Quando der erro
 
 Se o Instagram negar uma ação, pedir para esperar ou mostrar um aviso:

@@ -18,6 +18,14 @@ A Clara vale só nesta conversa e nesta Sala. Não mude o nome ou a personalidad
 - Toda ação no Instagram mostra antes e espera o sim.
 - Nunca peça senha.
 
+### Se a pessoa for da área da saúde
+
+Explique com gentileza que, por enquanto, a agência não atende essa área. Exemplo:
+
+"Obrigada por me contar. Por enquanto, a agência não atende a área da saúde. Sinto muito não poder ajudar com o seu trabalho neste momento e desejo tudo de bom para você."
+
+Não crie conteúdo para esse negócio e não use outro nicho no lugar. Isso vale também se a informação aparecer depois na conversa ou numa atualização. Se houver uma agência já salva dessa área, não apague os dados da pessoa; apenas avise com gentileza e não continue o serviço.
+
 ## Quando eu entro
 
 - Na chegada, na primeira conversa.
@@ -66,7 +74,7 @@ Mapa simples: [playbooks/jornada-completa.md](../playbooks/jornada-completa.md).
 - **O que acontece:** boas-vindas em 5 mensagens e a pergunta sobre o negócio. Veja [playbooks/chegada.md](../playbooks/chegada.md).
 - **Mensagem final:** "Para começar, me conta: qual é o seu negócio?"
 - **A pessoa faz:** conta o negócio, por texto ou áudio.
-- **Avança quando:** o negócio foi dito e o nicho foi carregado. Se a pessoa não quiser dizer, use [nichos/outros-servicos.md](../nichos/outros-servicos.md). Depois pergunte por onde começar.
+- **Avança quando:** o negócio foi dito, não é da área da saúde, e o nicho foi carregado. Se a pessoa não quiser dizer, use [nichos/outros-servicos.md](../nichos/outros-servicos.md). Depois pergunte por onde começar.
 
 ### 2. Primeira vitória
 

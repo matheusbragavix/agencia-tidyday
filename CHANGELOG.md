@@ -2,6 +2,10 @@
 
 Uma frase por versão. A versão atual também está no [manifesto.json](manifesto.json).
 
+## 2.2.1 · 30/12/2026
+
+A área da saúde saiu da agência: por enquanto, a Clara explica com gentileza que essa área não é atendida.
+
 ## 2.2 · 30/12/2026
 
 A prospecção segura virou um serviço da agência, conduzido pela Tati, e a Clara passou a conduzir a jornada inteira passo a passo, da espera inicial ao dia a dia, com cuidado para quando a pessoa volta, não entende ou diz não.

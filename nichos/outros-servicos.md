@@ -2,7 +2,9 @@
 
 Quando ler: quando o negócio não tiver um arquivo próprio, ou quando ainda não estiver claro qual arquivo usar.
 
-Vale para qualquer negócio de serviço que trabalha com agenda ou hora marcada, como aulas particulares, fotografia, consultoria, manutenção, limpeza, consultório e outros.
+Vale para qualquer negócio de serviço que trabalha com agenda ou hora marcada, como aulas particulares, fotografia, consultoria, manutenção, limpeza e outros.
+
+Não use este arquivo para a área da saúde. Nesse caso, siga [agentes/clara.md](../agentes/clara.md).
 
 ## Como montar o contexto
 

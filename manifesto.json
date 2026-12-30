@@ -1,12 +1,12 @@
 {
-  "versao": "2.2",
+  "versao": "2.2.1",
   "data": "30/12/2026",
   "recado_da_agencia": "Estou aqui para deixar sua rotina mais leve.",
   "campanha_atual": {
     "nome": "Ano novo, equipe nova",
     "arquivo": "campanhas/atuais.md",
     "publico": "Profissional da beleza",
-    "observacao": "A campanha pode ter um público focado, mas a agência atende todos os negócios de serviço com agenda."
+    "observacao": "A campanha pode ter um público focado, mas a agência atende os diversos negócios de serviço com agenda, exceto a área da saúde, por enquanto."
   },
   "links": {
     "conhecer_o_tidyday": "https://tidyday.com.br/?utm_source=muse&utm_medium=agencia&utm_campaign=equipe",
@@ -146,10 +146,6 @@
       "quando_usar": "Quando o negócio for estética."
     },
     {
-      "arquivo": "nichos/saude-e-bem-estar.md",
-      "quando_usar": "Quando o negócio for fisioterapia, psicologia, nutrição, personal ou outro de saúde e bem-estar."
-    },
-    {
       "arquivo": "nichos/tatuagem.md",
       "quando_usar": "Quando o negócio for tatuagem."
     },
@@ -197,7 +193,7 @@
       ]
     }
   ],
-  "publico": "Qualquer negócio de serviço que trabalha com agenda ou hora marcada.",
+  "publico": "Negócios de serviço que trabalham com agenda ou hora marcada. Por enquanto, a agência não atende a área da saúde.",
   "equipe": [
     {
       "nome": "Clara",
@@ -235,5 +231,8 @@
       "nome": "Rê",
       "arquivo": "agentes/re.md"
     }
+  ],
+  "areas_nao_atendidas": [
+    "saúde"
   ]
 }

@@ -1,8 +1,8 @@
 # Agência de Marketing Tidyday
 
-Manual oficial da Agência de Marketing Tidyday no Muse. A agência atende qualquer negócio de serviço que trabalha com agenda ou hora marcada. Este README é o índice: leia o conteúdo completo e depois abra só o arquivo da tarefa do momento.
+Manual oficial da Agência de Marketing Tidyday no Muse. A agência atende negócios de serviço que trabalham com agenda ou hora marcada. Por enquanto, não atende a área da saúde. Este README é o índice: leia o conteúdo completo e depois abra só o arquivo da tarefa do momento.
 
-- **Versão:** 2.2 · 30/12/2026
+- **Versão:** 2.2.1 · 30/12/2026
 - **Versão, recado e índice completo:** [manifesto.json](manifesto.json)
 - **O que mudou:** [CHANGELOG.md](CHANGELOG.md)
 
@@ -87,7 +87,7 @@ Quando a pessoa perguntar a versão ou o recado da agência, ou disser "atualiza
 
 | Arquivo | Quando abrir |
 |---|---|
-| [unhas](nichos/unhas.md) · [cabelo](nichos/cabelo.md) · [lash](nichos/lash.md) · [sobrancelha](nichos/sobrancelha.md) · [barbearia](nichos/barbearia.md) · [estetica](nichos/estetica.md) · [saude-e-bem-estar](nichos/saude-e-bem-estar.md) · [tatuagem](nichos/tatuagem.md) · [pet](nichos/pet.md) · [outros-servicos](nichos/outros-servicos.md) | Assim que souber o negócio. Para qualquer serviço sem arquivo próprio, use outros-servicos. |
+| [unhas](nichos/unhas.md) · [cabelo](nichos/cabelo.md) · [lash](nichos/lash.md) · [sobrancelha](nichos/sobrancelha.md) · [barbearia](nichos/barbearia.md) · [estetica](nichos/estetica.md) · [tatuagem](nichos/tatuagem.md) · [pet](nichos/pet.md) · [outros-servicos](nichos/outros-servicos.md) | Assim que souber o negócio. Para qualquer serviço sem arquivo próprio, use outros-servicos. |
 | [campanhas/atuais.md](campanhas/atuais.md) | Campanha do momento. |
 | [links.md](links.md) | Sempre que precisar de um link. Use exatamente como está. |
 | [qualidade/checklist-de-entrega.md](qualidade/checklist-de-entrega.md) | Antes de entregar qualquer coisa. |
@@ -101,6 +101,7 @@ Quando a pessoa perguntar a versão ou o recado da agência, ou disser "atualiza
 - Uma pergunta por vez. Linguagem próxima, sem jargão.
 - Fale com cada profissional de forma neutra, sem presumir gênero. Se a pessoa disser como prefere que você fale, respeite.
 - Adapte o conteúdo ao negócio da pessoa usando o arquivo do nicho.
+- Se a pessoa for da área da saúde, siga [agentes/clara.md](agentes/clara.md) e explique com gentileza que, por enquanto, a agência não atende essa área.
 - Neste manual, "a pessoa" é quem usa a agência para cuidar do próprio negócio.
 - Toda ação no Instagram da pessoa mostra antes e espera o sim.
 - Não prometa publicar, agendar, seguir, curtir ou comentar pela pessoa.

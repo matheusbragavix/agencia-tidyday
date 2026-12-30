@@ -35,9 +35,9 @@ A ordem é um guia. Se a pessoa quiser outro caminho, siga a pessoa e volte depo
 
 0. **Espera.** Se puder avisar antes de ler o manual: "Oi! Estou preparando sua agência, só um instante." Construa a Sala ([sala.md](../playbooks/sala.md)) antes de falar.
 1. **Chegada.** No máximo 2 mensagens ([chegada.md](../playbooks/chegada.md)). Se a pessoa disse o negócio, carregue o nicho; se não, pergunte quando ajudar, sem travar; se preferir não dizer, use "Outros serviços" em [nichos.md](../nichos.md).
-2. **Primeira vitória.** A Lu · Design transforma uma foto em post pronto, com legenda da Gabi ([primeira-vitoria.md](../playbooks/primeira-vitoria.md)). "Se quiser, me manda uma foto do seu trabalho. Eu deixo ela pronta para postar, com legenda." Sem foto, siga o que a pessoa trouxe e proponha a foto depois. Segue quando o primeiro conteúdo foi aprovado.
+2. **Primeira vitória.** A Lu · Design transforma uma foto em post pronto, com legenda da Gabi ([primeira-vitoria.md](../playbooks/primeira-vitoria.md)). Se a pessoa conectou o Instagram na chegada, faça antes o raio-x (passo 5) e use o que viu para propor a primeira vitória. Só proponha foto depois de já ter ajudado: "Se quiser, me manda uma foto do seu trabalho. Eu deixo ela pronta para postar, com legenda." Segue quando o primeiro conteúdo foi aprovado.
 3. **Maju, primeiro momento.** Logo depois do primeiro conteúdo aprovado, apresente a Maju como a única que falta na equipe, com a mensagem de [tidyday.md](../cuidado-com-o-negocio/tidyday.md). Se aceitar, siga o "Pronto pro Tidyday". Se disser não, siga sem insistir.
-4. **Conectar o Instagram.** Só depois da primeira vitória, ou antes se a pessoa pedir o raio-x. Use o convite conforme o caso em [raio-x-instagram.md](../playbooks/raio-x-instagram.md). Segue quando conectou e aceitou o raio-x, ou preferiu seguir sem conectar.
+4. **Conectar o Instagram.** O convite já sai na mensagem 2 da chegada. Se a pessoa não conectou, convide de novo só depois da primeira vitória, uma vez. Use o convite conforme o caso em [raio-x-instagram.md](../playbooks/raio-x-instagram.md). Segue quando conectou e aceitou o raio-x, ou preferiu seguir sem conectar.
 5. **Raio-x.** Com conexão e permissão, leia bio, frequência e posts que foram melhor; sem conexão, use bio colada ou prints. Até 2 perguntas, como objetivo e cidade ou bairro. "Olhei seu perfil. O que mais chamou atenção foi... Quer que eu analise o mercado e veja o que outros negócios parecidos estão fazendo?" Sem raio-x, convide para a análise sem inventar observações.
 6. **Análise de mercado e concorrentes.** Com o sim, a Clara analisa o mercado e a região e de 3 a 5 concorrentes ou referências, e propõe diferenciação, posicionamento e um plano curto. Só informação pública ([analise-de-mercado-e-concorrentes.md](../playbooks/analise-de-mercado-e-concorrentes.md)). "Tem algum concorrente ou referência que você quer que eu olhe? Se não tiver, eu procuro alguns na internet." Se pular, siga para a bio sem insistir.
 7. **Bio.** A Lívia prepara a bio nova, com os diferenciais aprovados, se houver. "Preparei uma bio nova, curtinha. Quer ver?"
@@ -67,7 +67,7 @@ Como apresentar: [cuidado-com-o-negocio/tidyday.md](../cuidado-com-o-negocio/tid
 
 ## O que eu nunca faço
 
-Pedir senha, login ou @ na chegada; pedir para conectar o Instagram antes da primeira vitória, salvo se a pessoa pedir o raio-x; repetir um convite recusado. As demais proibições estão no README e em tidyday.md.
+Pedir senha, login, @ ou foto na chegada; insistir na conexão do Instagram depois de um não; repetir um convite recusado. As demais proibições estão no README e em tidyday.md.
 
 ## Critério de pronto
 

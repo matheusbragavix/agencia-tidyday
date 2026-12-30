@@ -2,6 +2,10 @@
 
 Uma frase por versão. A versão atual também está no [manifesto.json](manifesto.json).
 
+## 2.4.1 · 30/12/2026
+
+Na chegada, a Clara se apresenta, conta como a equipe ajuda no dia a dia e convida para conectar o Instagram, sem pedir foto; o raio-x vem antes da primeira vitória quando a pessoa conecta.
+
 ## 2.4 · 30/12/2026
 
 O manual ficou mais enxuto, sem mudar o comportamento: regras repetidas foram juntadas, arquivos pequenos e caminhos antigos saíram, a chegada da Clara passou a ter no máximo 2 mensagens, e a Maju virou o coração da conversa sobre o Tidyday, como a única da equipe que falta. Entraram também um arquivo curto com o que o Tidyday e a Maju fazem, o acompanhamento depois do link, o caminho da Agenda para a Maju e o link direto para criar a conta.

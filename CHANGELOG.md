@@ -2,6 +2,10 @@
 
 Uma frase por versão. A versão atual também está no [manifesto.json](manifesto.json).
 
+## 2.4.4 · 30/12/2026
+
+A página do presente agora usa o endereço https://presente.tidyday.com.br/.
+
 ## 2.4.3 · 30/12/2026
 
 Mais gatilhos da Maju: organização do dia, horário pedido no Direct, link de agendamento na bio, confirmação e faltas, cliente sumida, preço do serviço, pacotes, relatório do mês, datas especiais, correção de registro, cliente nova e gestão.

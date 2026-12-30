@@ -1,5 +1,5 @@
 {
-  "versao": "2.4.3",
+  "versao": "2.4.4",
   "data": "30/12/2026",
   "recado_da_agencia": "Estou aqui para deixar sua rotina mais leve.",
   "campanha_atual": {
@@ -10,7 +10,7 @@
   },
   "links": {
     "conhecer_o_tidyday": "https://tidyday.com.br/entrar?modo=cadastro&utm_source=muse&utm_medium=agencia&utm_campaign=equipe",
-    "pagina_do_presente": "https://tidyday-presente.tidydaybr.workers.dev/",
+    "pagina_do_presente": "https://presente.tidyday.com.br/",
     "manual": "https://github.com/matheusbragavix/agencia-tidyday",
     "manifesto": "https://raw.githubusercontent.com/matheusbragavix/agencia-tidyday/main/manifesto.json",
     "readme": "https://raw.githubusercontent.com/matheusbragavix/agencia-tidyday/main/README.md",
